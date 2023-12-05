@@ -21,7 +21,7 @@ These are the high-level hardware and software changes required for Nvidia AGX O
   2.  Connect IMU to AGX board using USB cable
 
 ***
-# How to setup Nvidia AGX Orin 
+# How to setup Nvidia Orin Nano 
 This section describes steps to bring up AGX Orin kit, how to install ROS2 and its dependencies. 
 
 ## Flashing of Jetpack v5.1.2
