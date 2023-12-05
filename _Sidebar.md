@@ -13,7 +13,7 @@
     - [Setup for ToF using ROS2 Binding](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/ToF%E2%80%90using%E2%80%90ROS2_Bindings)
   - [Setup for IMU](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/How-to-setup-IMU)
   - [Setup for MCU](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/setup-MAX32650-MCU)
-  - [Setup for LIDAR](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki)
+  - [Setup for LIDAR](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Setup-for-LIDAR-(-Light-Detection-and-Ranging))
 > [Interfacing with ORIN Nano](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/)
   - [Interfacing TOF With ORIN Nano](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Interfacing-TOF-With-AGX-ORIN)
      - [Interface connection](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Interfacing-TOF-With-AGX-ORIN#interface-connection)
