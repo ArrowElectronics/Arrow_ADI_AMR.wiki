@@ -11,7 +11,6 @@ These are the high-level hardware and software changes required for Nvidia AGX O
 * 	[How to setup Nvidia Orin Nano](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/)     
   1.  Flash the Orin board.
   2.  Install ROS2 Galactic on Orin native OS
-  3.  Steps to work with ROS2 Humble docker
 
 * 	[How to setup ToF](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/)
   1.  Flash a SD card with its image file
