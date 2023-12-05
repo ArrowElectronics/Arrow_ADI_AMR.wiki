@@ -25,9 +25,9 @@ These are the high-level hardware and software changes required for Nvidia AGX O
 # How to setup Nvidia AGX Orin 
 This section describes steps to bring up AGX Orin kit, how to install ROS2 and its dependencies. 
 
-## Flashing of Jetpack v5.0.2
+## Flashing of Jetpack v5.1.2
 
- 1.  To get jetpack 5.0.2, install Nvidia SDK (Software Development Kit) manager in Ubuntu 20.04. You can’t install jetpack 5.0.2 with Ubuntu 18.04 or 
+ 1.  To get jetpack 5.1.2, install Nvidia SDK (Software Development Kit) manager in Ubuntu 20.04. You can’t install jetpack 5.0.2 with Ubuntu 18.04 or 
      older version. 
 
  2.  Download SDK Manager from this link: NVIDIA SDK Manager | NVIDIA Developer 
@@ -72,7 +72,7 @@ This section describes steps to bring up AGX Orin kit, how to install ROS2 and i
 
 ![image](https://user-images.githubusercontent.com/117731413/229500378-204fabc4-7d39-45e0-bce5-1dfcd05c83f5.png)
 
-## ROS2 Galactic setup on AGX Orin native OS   	
+## ROS2 Galactic setup on Orin nano native OS   	
 
 - For the engineers who are operating their AMR remotely takes SSH of the AMR. To visualize all the ROS2 topics, map and navigations process on RVIZ2 (a visualization tool) one need ROS2 system on the AGX Orin’s native OS. As of current date the Jetpack version provides a system with Ubuntu 20.04. For this jetpack version ROS2 galactic has the support to install from Debian. So, we recommend to use ROS2 galactic on AGX Orin only for visualization purposes. Note, that all the SLAM and Navigation algorithms works on a docker with ROS2 humble.
 
