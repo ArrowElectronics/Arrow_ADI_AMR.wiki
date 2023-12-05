@@ -3,6 +3,8 @@ Clone MaximSDK from ADI git repo for building FAE-Kit firmware.<br />
 ```
 https://github.com/Analog-Devices-MSDK/msdk
 ```
+![pcb_jtag](https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/152590090/b37bf77c-4c35-49d1-a7d0-bf6e8d210503)
+
 ## OpenOCD Installation(Maxim Integrated)
 If MaximSDK build is not possible then here is the manual setup for OpenOCD.<br />
 ***
