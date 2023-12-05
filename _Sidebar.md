@@ -8,7 +8,6 @@
 
   - [Setup Requirements for Software and Hardware Components](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Software-and-Hardware-Requirements)
      - [Setup for Nvidia Orin Nano dev kit](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Setup-of-System-Components)
-
      - [Flashing of Jetpack v5.1.2](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Setup-of-System-Components#flashing-of-jetpack-v502)
   - [Setup for TOF](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/How-to-Setup-ToF)
     - [Setup for ToF using ROS2 Binding](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/ToF%E2%80%90using%E2%80%90ROS2_Bindings)
