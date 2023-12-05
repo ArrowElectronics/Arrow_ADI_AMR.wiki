@@ -3,12 +3,6 @@
 - 16GB microSD card
 - A workstation which can be used to flash the image to SD card
 
-# Steps to flash the image (Windows and Linux machines)
-- Download the ADI ToF image from : [sdcard_image_for_TOF.zip](https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/sdcard_image_for_TOF.zip)
-- Follow steps given in the link given below: 
-https://github.com/analogdevicesinc/ToF/blob/master/doc/sdcard_burn.md
-
-
 ***
 
 - Connect the camera using USB-C cable to your workstation.  
