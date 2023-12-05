@@ -1,4 +1,4 @@
-# build a firmware using MaximSDK
+# How to build firmware using MaximSDK
 
 ## OpenOCD Installation(Maxim Integrated)
 
