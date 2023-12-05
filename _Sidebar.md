@@ -13,7 +13,7 @@
      - [ROS2 Galactic Setup on AGX Orin Native OS](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Setup-of-System-Components#ros2-galactic-setup-on-agx-orin-native-os)
   - [Setup for TOF](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/How-to-Setup-ToF)
     - [Setup for ToF using ROS2 Binding](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/ToF%E2%80%90using%E2%80%90ROS_Bindings)
-  - [Setup for IMU](https://github.com/ArrowElectronics/c/wiki/How-to-Setup-IMU)
+  - [Setup for IMU](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/How-to-setup-IMU)
 > [Interfacing with ORIN Nano](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/INTERFACING-AGX-ORIN)
   - [Interfacing TOF With ORIN Nano](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Interfacing-TOF-With-AGX-ORIN)
      - [Interface connection](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Interfacing-TOF-With-AGX-ORIN#interface-connection)
