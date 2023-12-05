@@ -19,7 +19,5 @@
 > [Interfacing with ORIN Nano](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/INTERFACING-AGX-ORIN)
   - [Interfacing TOF With ORIN Nano](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Interfacing-TOF-With-AGX-ORIN)
      - [Interface connection](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Interfacing-TOF-With-AGX-ORIN#interface-connection)
-     - [Step by Step Instructions](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Interfacing-TOF-With-AGX-ORIN#step-by-step-instructions)
-     - [Instructions/Challenges/Errors](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Interfacing-TOF-With-ORIN- Nano#instructionschallengeserrors)
   - [Interfacing IMU With ORIN NANO](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Interfacing-IMU-With-ORIN-NANO)
 
