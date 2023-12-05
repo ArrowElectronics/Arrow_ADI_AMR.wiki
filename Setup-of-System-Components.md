@@ -6,7 +6,7 @@ Please see here for information on [software and hardware requirements](https://
 
 # Setup Nvidia Orin Nano, ToF, and IMU
 
-These are the high-level hardware and software changes required for Nvidia AGX Orin, ToF, and IMU 
+These are the high-level hardware and software changes required for Nvidia Orin Nano, ToF, and IMU 
 
 * 	[How to setup Nvidia Orin Nano](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/)     
   1.  Flash the Orin board.
@@ -18,15 +18,15 @@ These are the high-level hardware and software changes required for Nvidia AGX O
   3.  Connect ToF to Orin Nano board.
 * 	[How to setup IMU](https://github.com/ArrowElectronics/Robotics_AMR/wiki/)
   1.  Connection between IMU and USB-ISS module
-  2.  Connect IMU to AGX board using USB cable
+  2.  Connect IMU to Orin nano board using USB cable
 
 ***
 # How to setup Nvidia Orin Nano 
-This section describes steps to bring up AGX Orin kit, how to install ROS2 and its dependencies. 
+This section describes steps to bring up Orin Nano kit, how to install ROS2 and its dependencies. 
 
 ## Flashing of Jetpack v5.1.2
 
- 1.  To get jetpack 5.1.2, install Nvidia SDK (Software Development Kit) manager in Ubuntu 20.04. You can’t install jetpack 5.0.2 with Ubuntu 18.04 or 
+ 1.  To get jetpack 5.1.2, install Nvidia SDK (Software Development Kit) manager in Ubuntu 20.04. You can’t install jetpack 5.1.2 with Ubuntu 18.04 or 
      older version. 
 
  2.  Download SDK Manager from this link: NVIDIA SDK Manager | NVIDIA Developer 
@@ -73,7 +73,7 @@ This section describes steps to bring up AGX Orin kit, how to install ROS2 and i
 
 ## ROS2 Galactic setup on Orin nano native OS   	
 
-- For the engineers who are operating their AMR remotely takes SSH of the AMR. To visualize all the ROS2 topics, map and navigations process on RVIZ2 (a visualization tool) one need ROS2 system on the AGX Orin’s native OS. As of current date the Jetpack version provides a system with Ubuntu 20.04. For this jetpack version ROS2 galactic has the support to install from Debian. So, we recommend to use ROS2 galactic on AGX Orin only for visualization purposes. Note, that all the SLAM and Navigation algorithms works on a docker with ROS2 humble.
+- For the engineers who are operating their AMR remotely takes SSH of the AMR. To visualize all the ROS2 topics, map and navigations process on RVIZ2 (a visualization tool) one need ROS2 system on the Orin nano’s native OS. As of current date the Jetpack version provides a system with Ubuntu 20.04. For this jetpack version ROS2 galactic has the support to install from Debian. So, we recommend to use ROS2 galactic on Orin Nano only for visualization purposes. Note, that all the SLAM and Navigation algorithms works on a docker with ROS2 humble.
 
 ROS2 galactic installation:[ ClickHere](https://docs.ros.org/en/galactic/Installation/Ubuntu-Install-Debians.html)
 
