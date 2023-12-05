@@ -6,6 +6,7 @@ Cartographer is a system that provides real-time simultaneous localization and m
 <img width="561" alt="Screenshot 2023-12-05 163942" src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/de0f1aa7-7c9a-4555-b718-eedb73a8ba6f">
 
 ### Command to install Cartographer 
+```
 sudo apt install ros-$ROS_DISTRO-cartographer
-
+```
 
