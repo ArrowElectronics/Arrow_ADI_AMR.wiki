@@ -1,8 +1,7 @@
 Welcome to the Arrow_ADI_AMR wiki!
 
-# VSLAM, Navigation ADI ToF and IMU with Nvidia Orin Nano
 
-![image]()
+![ArrowRoboticskit](https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/116285549/2d9af2a5-e52c-4b18-b5a6-a20535e03d9f)
 
 # About
 
