@@ -1,6 +1,11 @@
-# Build firmware using MaximSDK
-
+# Install MaximSDK:
+Clone MaximSDK from ADI git repo for building FAE-Kit firmware.<br />
+```
+https://github.com/Analog-Devices-MSDK/msdk
+```
 ## OpenOCD Installation(Maxim Integrated)
+If MaximSDK build is not possible then here is the manual setup for OpenOCD.<br />
+***
 
 Libraries required for OpenOCD:
 ```
@@ -21,10 +26,14 @@ Reload udev rules:<br />
 ```
 sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
-
 ### Flash MCU firmware using OpenOCD
 
-Clone FAE-Kit repo and build firmware using MaximSDK.<br />
+If MaximSDK is installed:
+```
+cd fae-kit/mcu-firmware/
+make clean all
+./flash-fw.sh
+```
 Look for omni_mec_bot.elf inside fae-kit/mcu-firmware/build/
 ```
 openocd -f interface/cmsis-dap.cfg -f target/max32650.cfg  -c  "program omni_mec_bot.elf verify exit reset"
