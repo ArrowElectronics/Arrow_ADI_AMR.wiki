@@ -2,7 +2,7 @@
 
 > [Home](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/)
 
-> [Overview System](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki#overview-system)
+> [Overview System](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/#overview-system)
 
 > [Setup of System Components](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Setup-of-System-Components)
 
