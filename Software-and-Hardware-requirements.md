@@ -15,9 +15,6 @@ These are the hardware specifications needed to perform AMR navigation.
 * [ADTF3175 Time-of-Flight sensor](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Software-and-Hardware-Requirements#adtf3175-tof)
 
 ***
-![image](https://user-images.githubusercontent.com/117731413/229495342-9887fd1f-8cc3-49f0-a876-9d81d5c2ac72.png)
-* [Nvidia Jetson AGX Orin dev kit]()
-***
 ![image](https://user-images.githubusercontent.com/117731413/229495370-689304fe-5271-4790-b77a-69e677fceadf.png)
 * [ADIS16470 Inertial measurement unit](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Software-and-Hardware-Requirements#adis16470-imu)
 ***
