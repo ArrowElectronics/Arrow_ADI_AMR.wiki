@@ -9,11 +9,12 @@ The Navigation Stack is fairly simple on a conceptual level. It takes in informa
 ![1574165939175819](https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/330304b8-b5dd-4d44-9c0c-61dce63593e3)
 
 ### Command to install Navigation
+```
 sudo apt update
 
 sudo apt-get install ros-$ROS_DISTRO-navigation
 
 source /opt/ros/$ROS_DISTRO/setup.bash
-
+```
 
 
