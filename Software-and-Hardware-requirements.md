@@ -3,9 +3,10 @@
 There are various software stacks used for the complete use cases. Here is the list of the same:
 * [Jetpack v5.1.2 on Orin Nano](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/_new#_Setup_for_Nvidia)
 * [ROS2 Galactic](https://docs.ros.org/en/galactic/index.html)
-* [Nav2 Galactic](https://index.ros.org/p/navigation2/#humble)
-* [RTABMap Galactic](https://github.com/introlab/rtabmap/tree/humble-devel)
-* [RTABMap ROS Galactic](https://github.com/introlab/rtabmap_ros/tree/humble-devel)
+* [Nav2 Galactic](https://index.ros.org/p/navigation2/#galactic)
+* [Cartographer Galactic]()
+* [RTABMap Galactic](https://github.com/introlab/rtabmap/tree/galactic-devel)
+* [RTABMap ROS Galactic](https://github.com/introlab/rtabmap_ros/tree/galactic-devel)
 * [Robot_localization Galactic](https://index.ros.org/p/robot_localization/)
 
 # Hardware requirements
