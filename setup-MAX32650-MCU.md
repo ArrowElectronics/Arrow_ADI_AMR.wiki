@@ -40,6 +40,6 @@ make clean all
 ```
 If MaximSDK is not built on the system, Look for omni_mec_bot.elf inside fae-kit/mcu-firmware/build/ and run below command.
 ```
-openocd -f interface/cmsis-dap.cfg -f target/max32650.cfg  -c  "program omni_mec_bot.elf verify exit reset"
+openocd -f /usr/local/share/openocd/scripts/interface/cmsis-dap.cfg -f /usr/local/share/openocd/scripts/target/max32650.cfg  -c  "program omni_mec_bot.elf verify exit reset"
 ```
 
