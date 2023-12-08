@@ -1,7 +1,32 @@
 # overview
-The MaximSDK is a cross platform library for the Analog Devices depth cameras based on the ADSD3100 TOF Signal Processor. It provides support for data processing on the embedded processor platform as well as for USB, Ethernet, Offline or Wi-Fi to connect to a host computer. This flexibility enables evaluation across a wide range of use cases and environments.
+This Arrow Robot SDK is a cross platform library for the AMR Robot. It provides support data transmit to MCU to a host computer or vice versa. Host computer and MCU communicate via USB. This flexibility enables evaluation across a wide range of use cases and environments.
 
-The SDK provides an API to control the ToF camera, AB stream and depth data. Windows support are built into the SDK as well as sample code and wrappers for various languages including Python and C/C++.
+The SDK includes an API for controlling command velocity, odometry, and temperature sensor data in Ros2 topics. This SDK includes test code and wrappers for a variety of languages, including Python, C/C++, and Ros2.
+
+```
+git clone -b main https://github.com/ArrowElectronics/Arrow_ADI_AMR
+
+cd fae-kit
+mkdir build && cd build
+cmake ..
+make -j32
+sudo make install
+
+```
+Ros2 Bindings
+
+```
+cd ros2_ws
+source /opt/ros/galactic/install/setup.bash
+colcon build
+
+```
+sudo systemctl enable multinode.service
+sudo systemctl restart multinode.service
+
+debug logs:
+sudo journalctl -fu multinode.service
+
 
 ## To Bringup the robot and foxglove
 ### To add hotspot service file
