@@ -4,7 +4,7 @@ Welcome to the Arrow_ADI_AMR wiki!
 ![ArrowRoboticskit](https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/116285549/2d9af2a5-e52c-4b18-b5a6-a20535e03d9f)
 
 # What is an AMR (Autonomous Mobile Robot) ?
-An autonomous mobile robot is not simply a programmed machine. The AMR is one that, in addition to the initial programming, has a certain degree of independence to make decisions in the middle of the work environment, without the need for human intervention.Autonomous Mobile Robots are PLC or PC controlled robotic vehicles that navigate autonomously without need of tapes or reflectors and that are  able to avoid obstacles.Mobile Robots use a complex array of sensors, artificial intelligence, machine learning, and computing for path planning to interpret and move around  their environment.
+AMR are robots capable of navigating and performing tasks in dynamic environments without constant human intervention or guidance. These robots utilize various sensors, algorithms, and decision-making capabilities to autonomously move, interact with their surroundings, and execute predefined tasks or missions. AMRs find applications across various industries, including logistics, manufacturing, healthcare, retail, agriculture, and more. They offer benefits such as increased efficiency, improved safety, cost savings through automation, and the ability to handle tasks in dynamic and unstructured environments.
 
 # About
 
