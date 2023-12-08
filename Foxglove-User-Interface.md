@@ -35,6 +35,26 @@ Publish panel will open and select panel on the left-hand side and select the to
 <img width="455" alt="image" src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/152971347/6ba18839-41ec-4d18-b872-310e3b8bf685">
 <img width="458" alt="image" src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/152971347/3f3ce063-d66d-4d94-9768-260201f96496">
 
+Enter true to start the desired operation, and false to stop the desired operation in publish panel.    
+Example to start navigation:  
+`{
+  "teleop": {
+    "data": false
+  },
+  "lidar": {
+    "data": true
+  },
+  "slam_navigation": {
+    "data": true
+  },
+  "tof": {
+    "data": true
+  },
+  "urdf": {
+    "data": true
+  }
+}`
+
 # 3D Panel Selection 
 After clicking over the 
 <img width="17" alt="image" src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/152971347/8045c94b-6335-4802-b24a-db2cb950c0e4">
