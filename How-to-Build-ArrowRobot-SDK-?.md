@@ -21,31 +21,37 @@ source /opt/ros/galactic/install/setup.bash
 colcon build
 
 ```
-sudo systemctl enable multinode.service
-sudo systemctl restart multinode.service
-
-debug logs:
-sudo journalctl -fu multinode.service
-
-
 ## To Bringup the robot and foxglove
-### To add hotspot service file
+
+### To run hotspot service file
 ```
-sudo cp hotspot.service /lib/systemd/system/.
-sudo cp hotspot.sh /usr/bin/.
 sudo systemctl enable hotspot.service
 sudo systemctl start hotspot.service
+
 ```
-### To add multinode service file
+sudo journalctl -fu hotspot.service
+
 ```
-sudo cp multinode.service /lib/systemd/system/.
+### To run multinode service file
+
+```
 sudo systemctl enable multinode.service
 sudo systemctl start multinode.service
+
+```
+### debug logs execute below command:
+```
+sudo journalctl -fu multinode.service
+
 ```
 ### To add foxglove service file
 ```
-sudo cp foxglovewebsocket.service /lib/systemd/system/.
 sudo systemctl enable foxglovewebsocket.service
 sudo systemctl start foxglovewebsocket.service
-```
 
+```
+### debug logs execute below command:
+```
+sudo journalctl -fu foxglovewebsocket.service
+
+```
