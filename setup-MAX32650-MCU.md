@@ -1,3 +1,10 @@
+# Overview
+**MAX32650**<br />
+The [MAX32650FTHR](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/max32650fthr.html#overview-features-and-benefits) EV kit provides a platform for evaluating the capabilities of the MAX32650 ultra-low-power memory-scalable microcontroller designed specifically for high-performance, battery-powered applications.
+***
+**MaximSDK**<br />
+The Maxim Microcontrollers SDK (MSDK), now a part of [Analog Devices](https://www.analog.com/en/index.html), contains the necessary software and tools to develop firmware for the [MAX32xxx and MAX78xxx Microcontrollers](https://www.analog.com/en/parametricsearch/10984). That includes register and system startup files to enable low-level development for its [supported parts](https://analog-devices-msdk.github.io/msdk/USERGUIDE/#supported-parts). It also provides higher-level peripheral driver APIs (written in C) alongside various utilities, third-party libraries, Board Support Packages (BSPs), and a set of example programs for each microcontroller.
+
 # Install MaximSDK:
 Clone MaximSDK from ADI git repo for building FAE-Kit firmware.
 Follow [[MAX32650|https://analog-devices-msdk.github.io/msdk/USERGUIDE/]] userguide for more details.<br />
