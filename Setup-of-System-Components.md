@@ -8,7 +8,7 @@ Please see here for information on [software and hardware requirements](https://
 
 These are the high-level hardware and software changes required for Nvidia Orin Nano, ToF, and IMU 
 
-* 	[How to setup Nvidia Orin Nano](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/)     
+* 	[How to setup Nvidia Orin Nano](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/How-to-setup-Nvidia-Orin-Nano)     
   1.  Flash the Orin board.
   2.  Install ROS2 Galactic on Orin native OS
 
