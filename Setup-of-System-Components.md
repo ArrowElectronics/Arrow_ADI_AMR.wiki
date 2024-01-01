@@ -12,7 +12,7 @@ These are the high-level hardware and software changes required for Nvidia Orin 
   1.  Flash the Orin board.
   2.  Install ROS2 Galactic on Orin native OS
 
-* 	[How to setup ToF](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/)
+* 	[How to setup ToF](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/How-to-Setup-ToF)
   1.  Flash a SD card with its image file
   2.  Boot ToF with SD card
   3.  Connect ToF to Orin Nano board.
