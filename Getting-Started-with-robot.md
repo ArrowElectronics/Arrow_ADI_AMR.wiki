@@ -11,11 +11,11 @@ Power on Robot by pressing the switch on backside of robot with power symbol, th
 ## OLED displaying Information
 OLED will currently be displaying  the battery status of the robot, either Master is UP or DOWN (Orin is communicating or Not), SSID and password of the network created by the robot, IP of wifi-hotspot and ethernet (if available), and also shows temperature inside the robot .
 
-<img src=https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/7b17f5de-c49b-4dd4-aa73-ff6afd598765 width="200">
-<img src=https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/a4cfcf80-55a7-43bd-b87e-14ed1dfcde77 width="200">
-<img src=https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/96722803-b7b1-4170-96f5-80e05ca2e870 width="200">
-<img src=https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/dc62c5e2-67ea-4851-8ef0-9d46c0e51cfc width="200">
-<img src=https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/2b6d4888-6a27-4398-b352-ae661d9e0259 width="200">
+<img src=https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/7b17f5de-c49b-4dd4-aa73-ff6afd598765 width="150">
+<img src=https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/a4cfcf80-55a7-43bd-b87e-14ed1dfcde77 width="150">
+<img src=https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/96722803-b7b1-4170-96f5-80e05ca2e870 width="150">
+<img src=https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/dc62c5e2-67ea-4851-8ef0-9d46c0e51cfc width="150">
+<img src=https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/2b6d4888-6a27-4398-b352-ae661d9e0259 width="150">
 
 
 
