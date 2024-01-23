@@ -10,22 +10,35 @@
 <img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/886b8982-b4a7-449d-b253-07ef02d96c0c" width="700"><br><br>
 <img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/147611492/2e5c7f31-82d4-46c9-ad12-6f853261427d" width="700"><br><br>
 
-<p>Enter true to start the desired operation, and false to stop the desired operation in publish panel.<br>
-Example to start navigation:</p>
-`{
-  "teleop": {
-    "data": false
-  },
-  "lidar": {
-    "data": true
-  },
-  "slam_navigation": {
-    "data": true
-  },
-  "tof": {
-    "data": true
-  },
-  "urdf": {
-    "data": true
-  }
-}`
+<p>Enter true to start the desired operation, and false to stop the desired operation in publish panel.</p>
+
+## 3D Panel Selection 
+After clicking over the 
+<img width="17" alt="image" src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/152971347/8045c94b-6335-4802-b24a-db2cb950c0e4">
+and click over 3D.     
+In 3D, click over panel on top left corner and Select *Display Frame* as map.
+
+<img width="480" alt="image" src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/152971347/5577329e-e8df-49d6-a8d4-e62d531a7af9">
+
+## Enabling topics to visualize on map
+Scroll down in the panel section of 3D, select the topic with the eye button on the right of topics available in the *Topics* section. This will enable the topics and make them appear on 3D.
+
+<img width="480" alt="image" src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/152971347/99a8c379-6c75-494e-8227-a7f2be9985e1"><br>
+
+## Navigation in 3D
+To initialize the robot on loaded map, scroll on 3D panel settings inside "Publish" select Type as "Pose estimate". 
+Enter topic "/initialpose". 
+
+<img width="204" alt="image" src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/152971347/b8c1419d-1aee-444b-a7df-c669ebed9bee">
+
+After this click over the box (colored red) as shown in image 
+
+<img width="480" alt="image" src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/152971347/9196529c-1e22-4b51-af17-0187108f6fd0">
+
+To give goal to robot, again open 3D panel settings scroll down to Publish section and select Type as "Pose" and Enter topic "/goal_pose".
+
+<img width="204" alt="image" src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/152971347/015426f1-7bb5-4885-a277-5f9dea1f43b7">
+
+On the 3D page (where map is visible), click on the red colored box (shown in image below) and give the goal on the map.
+
+<img width="480" alt="image" src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/152971347/e62e88fd-630b-468a-b371-36f8b6fa4b5e">
