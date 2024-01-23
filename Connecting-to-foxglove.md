@@ -24,6 +24,9 @@ In 3D, click over panel on top left corner and Select *Display Frame* as map.
 Scroll down in the panel section of 3D, select the topic with the eye button on the right of topics available in the *Topics* section. This will enable the topics and make them appear on 3D.
 
 <img width="480" alt="image" src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/152971347/99a8c379-6c75-494e-8227-a7f2be9985e1"><br>
+## Teleop using joystick
+True the teleop command in publish command, it will the start teleoperation. Press the home button on joystick remote. It will show 2 blue LEDs when connected.
+In order to move the robot in forward, backward, sideways use the left side of joystick and for implace rotation use the right side of joystick.
 
 ## Navigation in 3D
 To initialize the robot on loaded map, scroll on 3D panel settings inside "Publish" select Type as "Pose estimate". 
