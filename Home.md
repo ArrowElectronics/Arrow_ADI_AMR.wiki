@@ -1,9 +1,11 @@
-Welcome to the Arrow_ADI_AMR wiki!
+# Arrowbot AMR Reference Design
+
+### Proof-of-Concept Design: Autonomous Mobile Robot (AMR) with Accurate Indoor Positioning and Navigation
 
 
-![ArrowRoboticskit](https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/116285549/2d9af2a5-e52c-4b18-b5a6-a20535e03d9f)
+![AMR_reference_design](https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/148544175/44e1ffb4-7b9e-48e2-bfc1-0dbf74ef598e)
 
-# What is an AMR (Autonomous Mobile Robot) ?
+# What is an AMR (Autonomous Mobile Robot)?
 AMR are robots capable of navigating and performing tasks in dynamic environments without constant human intervention or guidance. These robots utilize various sensors, algorithms, and decision-making capabilities to autonomously move, interact with their surroundings, and execute predefined tasks or missions. AMRs find applications across various industries, including logistics, manufacturing, healthcare, retail, agriculture, and more. They offer benefits such as increased efficiency, improved safety, cost savings through automation, and the ability to handle tasks in dynamic and unstructured environments.
 
 # About
