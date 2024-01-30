@@ -16,7 +16,7 @@
 * ### [Foxglove User Interface ](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Foxglove-User-Interface)
 * ### [Connecting to Foxglove](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Connecting-to-foxglove)
 * ### [Connecting to Robot Over Hotspot](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Connecting-to-Robot-over-hotspot)
-* ### [Setup for LIDAR ( Light Detection and Ranging) ](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Setup-for-LIDAR-(-Light-Detection-and-Ranging))
+* ### [Setup for LIDAR (Light Detection and Ranging) ](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Setup-for-LIDAR-(-Light-Detection-and-Ranging))
 * ### [Setup MAX32650 MCU ](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/setup-MAX32650-MCU)
 * ### [Navigation with TOF Tutorial on Arrow ADI AMR](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Navigation-With-TOF-Tutorial-On-Arrow-ADI-AMR)
 * ### [How to Build Arrow ADI AMR SDK? ](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/How-to-build-ArrowADIAMR-SDK)
