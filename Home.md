@@ -1,18 +1,56 @@
 # Arrowbot AMR Reference Design
 
-### Proof-of-Concept Design: Autonomous Mobile Robot (AMR) with Accurate Indoor Positioning and Navigation
+## Proof-of-Concept Design: Autonomous Mobile Robot (AMR) with Accurate Indoor Positioning and Navigation
+
+<br><br>
+
+![AMR_reference_design](https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/AMR_reference_design_1200x500-.png)
+
+<br><br>
+
+The Arrowbot AMR reference design simplifies development of autonomous mobile robots by providing a ready-to-use platform for testing robot navigation, object detection, collision avoidance, and indoor scene mapping capabilities. It combines ADI sensor fusion technology with Trinamic motor drivers to ensure safe and efficient movement. The software stack is built on the Robot Operating System (ROS2) framework, making it easy to integrate with existing robotics systems.
+
+### Benefits of using the ArrowBot AMR Reference Platform:
+
+* **Accelerated development:** The ArrowBot AMR Reference Platform provides a ready-to-use platform for developing AMRs, significantly reducing development time.
+* **Reduced costs:** The ArrowBot AMR Reference Platform is a cost-effective solution for developing AMRs. It includes all the necessary hardware and software.
+* **Easy integration:** The ArrowBot AMR Reference Platform is based on open-source standards, making it easy to integrate with existing robotics systems.
+
+## System Block Diagram
+<br><br>
+<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/System%20Block%20Diagram.jpg" width="1000" alt-text="System Block Diagram">
+<br><br>
+
+### Processing
+
+| Part Number             | Description                                          | Datasheet            |
+|-------------------------|------------------------------------------------------|----------------------|
+| [945-13766-0007-000](https://www.arrow.com/en/products/945-13766-0007-000/nvidia) | NVIDIA® Jetson Orin™ Nano Developer Kit | [Download](https://static6.arrow.com/aropdfconversion/c86fa1f5ba62313c39be3db382525230e675c8b/jetson-orin-datasheet-nano-developer-kit-2659382-r3.pdf) |
+| [RB5 VISION KIT](https://www.arrow.com/en/products/rb5-vision-kit/thundercomm) | Qualcomm® QRB5165 SoC for IoT  | [Download](https://static6.arrow.com/aropdfconversion/4b2282577da8a59a20445f163c5407f07d15694b/pgurl_8a3a6c19-9bf5-4dfa-b990-58dbdc943e8b.pdf) |
+| [MAX32650](https://www.arrow.com/en/products/search?cat=&q=MAX32650&r=true) | Ultra-Low-Power Analog Devices Arm® Cortex®-M4 with FPU-Based MCU | [Download](https://static6.arrow.com/aropdfconversion/68d19c60a77d9409a09665c9d3ecde47bf4c0fbb/max32650-max32652.pdf) |
 
 
-![AMR_reference_design](https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/148544175/44e1ffb4-7b9e-48e2-bfc1-0dbf74ef598e)
+### Sensors
 
-# What is an AMR (Autonomous Mobile Robot)?
-AMR are robots capable of navigating and performing tasks in dynamic environments without constant human intervention or guidance. These robots utilize various sensors, algorithms, and decision-making capabilities to autonomously move, interact with their surroundings, and execute predefined tasks or missions. AMRs find applications across various industries, including logistics, manufacturing, healthcare, retail, agriculture, and more. They offer benefits such as increased efficiency, improved safety, cost savings through automation, and the ability to handle tasks in dynamic and unstructured environments.
+| Part Number             | Description                                          | Datasheet            |
+|-------------------------|------------------------------------------------------|----------------------|
+| [Eval-ADTF3175D-NXZ](https://www.arrow.com/en/products/eval-adtf3175d-nxz/analog-devices) | Time of Flight Evaluation Kit | [Learn more](https://www.arrow.com/en/products/eval-adtf3175d-nxz/analog-devices) |
+| [ADIS16470](https://www.arrow.com/en/products/adis16470amlzx/analog-devices) | Wide Dynamic Range, Miniature MEMs IMU  | [Download](https://static6.arrow.com/aropdfconversion/b943ef96d142b2ec56fb55beb57e4100a0b9ef9a/adis16470.pdf) |
+| [ADT7301](https://www.arrow.com/en/products/search?cat=&q=ADT7301&r=true) | MicroPower Digital Temperature Sensor | [Download](https://static6.arrow.com/aropdfconversion/c552bc18e4375096db6506e428d3f5df5b681f86/450080536944672adt7301.pdf) |
 
-# About
 
-- This site is meant for robotics developers, who want to perform autonomous mobile robot navigation on their ROS2 enabled robots using the ROS2 packages, [EVAL-ADTF3175D-NXZ Time of Flight sensor](https://wiki.analog.com/resources/eval/user-guides/eval-adtf3175d-nxz#eval-adtf3175d-nxz), [ADIS16470 Inertial Measurement Unit](https://www.analog.com/en/products/adis16470.html) and [NVIDIA Orin Nano Developer Kit](https://developer.nvidia.com/embedded/learn/jetson-orin-nano-devkit-user-guide/index.html),[MCU MAX32650](https://www.analog.com/media/en/technical-documentation/data-sheets/max32650-max32652.pdf).
-- It contains information on hardware and software requirements, setup instructions for individual components, instructions for interfacing sensors with the Orin Nano Dev kit, and tutorials on robot navigation using [Cartographer](https://github.com/cartographer-project/cartographer).
+### Motion Control
 
-# Block diagram
+| Part Number             | Description                                          | Datasheet            |
+|-------------------------|------------------------------------------------------|----------------------|
+| [TMC5240](https://www.arrow.com/en/products/tmc5240atj/analog-devices) | Smart Integrated Stepper Driver and Controller | [Download](https://static6.arrow.com/aropdfconversion/aed28f90546521d5c7e088bff36cc2e9deeebc66/tmc5240_datasheet_rev_0.pdf) |
+| [QSH4218-51-10-049-10K](https://www.arrow.com/en/products/qsh4218-51-10-049-10k/analog-devices) | NEMA 17 stepper motor  | [Download](https://static6.arrow.com/aropdfconversion/f331a3609cbb2434bfd436d330d1add2aef5249d/qsh4218-x-10k_datasheet_rev1.40.pdf) |
 
-![FAE_Kit_Soft_Arch](https://github.com/ArrowElectronics/Arrow_ADI_AMR/assets/116285549/46c8882c-c726-4092-b2f8-67414d0daf1d)
+
+### Power
+
+| Part Number             | Description                                          | Datasheet            |
+|-------------------------|------------------------------------------------------|----------------------|
+| [MAX25302](https://www.arrow.com/en/products/search?q=MAX25302&r=true) | Low Noise LDO Linear Regulators | [Download](https://static6.arrow.com/aropdfconversion/e6182bc02860a66c96530501d7a2341690909ac8/max25302a-max25302b.pdf) |
+| [LTC7805](https://www.arrow.com/en/products/search?cat=&q=LTC7805&r=true) | Low I<sub>Q</sub>, Synchronous Step-Down Controller  | [Download](https://static6.arrow.com/aropdfconversion/3b7d5c76be95e1b23d3bdfb1a92781b741065dcb/ltc7805.pdf) |
+| [ADT7301](https://www.arrow.com/en/products/search?cat=&q=ADT7301&r=true) | MicroPower Digital Temperature Sensor | [Download](https://static6.arrow.com/aropdfconversion/c552bc18e4375096db6506e428d3f5df5b681f86/450080536944672adt7301.pdf) |
