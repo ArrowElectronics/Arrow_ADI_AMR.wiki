@@ -16,20 +16,19 @@ The Arrow SmartRover AMR reference design simplifies the development of autonomo
 * **Reduced costs:** Offers a cost-effective solution, providing all essential hardware and software components for AMR development.
 * **Easy integration:** Based on open-source standards, streamlining integration into existing robotics systems.
 
-<br><br>
-<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/System%20Block%20Diagram.jpg" width="1000" alt-text="System Block Diagram">
-<br><br>
 
 ## System Block Diagram
 <br><br>
 <img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/System%20Block%20Diagram.jpg" width="1000" alt-text="System Block Diagram">
 <br><br>
 
+
+
 ### Processing
 
 | Part Number             | Description                                          | Datasheet            |
 |-------------------------|------------------------------------------------------|----------------------|
-| [945-13766-0007-000](https://www.arrow.com/en/products/945-13766-0007-000/nvidia) | NVIDIA® Jetson Orin™ Nano Developer Kit | [Download](https://static6.arrow.com/aropdfconversion/c86fa1f5ba62313c39be3db382525230e675c8b/jetson-orin-datasheet-nano-developer-kit-2659382-r3.pdf) |
+| [945-13766-0007-000](https://www.arrow.com/en/products/945-13766-0007-000/nvidia)  <br> [945-13766-0000-000](https://www.arrow.com/en/products/945-13766-0007-000/nvidia) <br> [945-13766-0005-000](https://www.arrow.com/en/products/945-13766-0005-000/nvidia) | NVIDIA® Jetson Orin™ Nano Developer Kit | [Download](https://static6.arrow.com/aropdfconversion/c86fa1f5ba62313c39be3db382525230e675c8b/jetson-orin-datasheet-nano-developer-kit-2659382-r3.pdf) |
 | [RB5 VISION KIT](https://www.arrow.com/en/products/rb5-vision-kit/thundercomm) | Qualcomm® QRB5165 SoC for IoT  | [Download](https://static6.arrow.com/aropdfconversion/4b2282577da8a59a20445f163c5407f07d15694b/pgurl_8a3a6c19-9bf5-4dfa-b990-58dbdc943e8b.pdf) |
 | [MAX32650](https://www.arrow.com/en/products/search?cat=&q=MAX32650&r=true) | Ultra-Low-Power Analog Devices Arm® Cortex®-M4 with FPU-Based MCU | [Download](https://static6.arrow.com/aropdfconversion/68d19c60a77d9409a09665c9d3ecde47bf4c0fbb/max32650-max32652.pdf) |
 
@@ -38,7 +37,7 @@ The Arrow SmartRover AMR reference design simplifies the development of autonomo
 
 | Part Number             | Description                                          | Datasheet            |
 |-------------------------|------------------------------------------------------|----------------------|
-| [Eval-ADTF3175D-NXZ](https://www.arrow.com/en/products/eval-adtf3175d-nxz/analog-devices) | Time of Flight Evaluation Kit | [Learn more](https://www.arrow.com/en/products/eval-adtf3175d-nxz/analog-devices) |
+| [Eval-ADTF3175D-NXZ](https://www.arrow.com/en/products/eval-adtf3175d-nxz/analog-devices) | Time of Flight Evaluation Kit | [Learn More](https://www.arrow.com/en/products/eval-adtf3175d-nxz/analog-devices) |
 | [ADIS16470](https://www.arrow.com/en/products/adis16470amlzx/analog-devices) | Wide Dynamic Range, Miniature MEMs IMU  | [Download](https://static6.arrow.com/aropdfconversion/b943ef96d142b2ec56fb55beb57e4100a0b9ef9a/adis16470.pdf) |
 | [ADT7301](https://www.arrow.com/en/products/search?cat=&q=ADT7301&r=true) | MicroPower Digital Temperature Sensor | [Download](https://static6.arrow.com/aropdfconversion/c552bc18e4375096db6506e428d3f5df5b681f86/450080536944672adt7301.pdf) |
 
