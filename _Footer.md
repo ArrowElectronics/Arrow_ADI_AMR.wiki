@@ -20,6 +20,6 @@ Demos include
 <br><br>
 
 <div align="center">
-<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Arrow%20SmartRover%20AMR%20Logos.png" width="600">
+<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Arrow%20SmartRover%20AMR%20Logos_N.png" width="600">
 </div>
 <br><br>
