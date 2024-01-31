@@ -1,4 +1,4 @@
-# Arrowbot AMR Reference Design
+# Arrow SmartRover AMR Reference Design
 
 ## Proof-of-Concept Design: Autonomous Mobile Robot (AMR) with Accurate Indoor Positioning and Navigation
 
@@ -8,13 +8,17 @@
 
 <br><br>
 
-The Arrowbot AMR reference design simplifies development of autonomous mobile robots by providing a ready-to-use platform for testing robot navigation, object detection, collision avoidance, and indoor scene mapping capabilities. It combines ADI sensor fusion technology with Trinamic motor drivers to ensure safe and efficient movement. The software stack is built on the Robot Operating System (ROS2) framework, making it easy to integrate with existing robotics systems.
+The Arrow SmartRover AMR reference design simplifies the development of autonomous mobile robots by providing a ready-to-use platform for testing robot navigation, object detection, collision avoidance, and indoor scene mapping capabilities. It combines ADI sensor fusion technology with Trinamic motor drivers to ensure safe and efficient movement. The software stack is built on the Robot Operating System (ROS2) framework, making it easy to integrate with existing robotics systems.
 
-### Benefits of using the ArrowBot AMR Reference Platform:
+### Benefits of using the Arrow SmartRover AMR Reference Platform:
 
-* **Accelerated development:** The ArrowBot AMR Reference Platform provides a ready-to-use platform for developing AMRs, significantly reducing development time.
-* **Reduced costs:** The ArrowBot AMR Reference Platform is a cost-effective solution for developing AMRs. It includes all the necessary hardware and software.
-* **Easy integration:** The ArrowBot AMR Reference Platform is based on open-source standards, making it easy to integrate with existing robotics systems.
+* **Accelerated development:** Provides a ready-to-use platform for developing AMRs, significantly reducing time to market.
+* **Reduced costs:** Offers a cost-effective solution, providing all essential hardware and software components for AMR development.
+* **Easy integration:** Based on open-source standards, streamlining integration into existing robotics systems.
+
+<br><br>
+<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/System%20Block%20Diagram.jpg" width="1000" alt-text="System Block Diagram">
+<br><br>
 
 ## System Block Diagram
 <br><br>
