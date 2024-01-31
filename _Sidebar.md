@@ -4,8 +4,8 @@
 * ### [AMR Introduction and Overview](#)
 * ### [Kit Contents and Packaging List](#)
 * ### [Getting Started with the Demo](#)
-  * #### [Putting the Reference Kit Together](#) 
-  * #### [List of Demos Available](#)
+  * **[Putting the Reference Kit Together](#)** 
+  * **[List of Demos Available](#)**
 
     * [Tele Operation](#)
     * [Object Detection](#)
@@ -13,12 +13,12 @@
 
 * ### [Software for Developers](#)
 
-  * #### [Sensors](#) 
+  * **[Sensors](#)** 
 
     * [ToF](#)
     * [IMU](#)
 
-  * #### [Processing](#) 
+  * **[Processing](#)** 
 
     * [MAX32650](#)
     * [NVIDIA Orin](#)
