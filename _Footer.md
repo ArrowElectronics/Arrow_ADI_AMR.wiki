@@ -1,4 +1,5 @@
 <br>
+
 ## How to Request the SmartRover AMR Reference Platform
 
 To request the SmartRover AMR Reference Platform, please send an email to - [GC.US.Robotics.COE@Arrow.com](mailto:gc.us.robotics.coe@arrow.com).
