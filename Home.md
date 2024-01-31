@@ -4,7 +4,7 @@
 
 <br><br>
 
-![AMR_reference_design](https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/AMR_reference_design_1200x500-.png)
+![AMR_reference_design](https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/AMR_reference_design_1200x500-New.png)
 
 <br><br>
 
