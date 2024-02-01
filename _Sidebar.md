@@ -7,9 +7,11 @@
   * **[Putting the Reference Kit Together](#)** 
   * **[List of Demos Available](#)**
 
-    * [Tele Operation](#)
-    * [Object Detection](#)
-    * [Autonomous Navigation with Dynamic Obstacles](#)
+    * [Teleoperation](#)
+    * [Simultaneous Localization and Mapping (SLAM)](#)
+    * [Autonomous Navigation](#)
+    * [Obstacle Detection and Avoidance](#)
+    * [Sensor Fusion](#)
 
 * ### [Software for Developers](#)
 
