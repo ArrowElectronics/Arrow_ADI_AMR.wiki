@@ -24,13 +24,40 @@ The Arrow SmartRover AMR reference design simplifies the development of autonomo
 
 
 
-### Processing
+<table style="width: 100%;">
+<thead>
+<tr>
+<th style="width: 25%;">Part Number</th>
+<th style="width: 50%;">Description</th>
+<th style="width: 25%;">Datasheet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="width: 25%;"><a href="https://www.arrow.com/en/products/945-13766-0007-000/nvidia">945-13766-0007-000</a> - Kit for IN, TW Regions
+</td>
+<td style="width: 50%;" rowspan="3">NVIDIA® Jetson Orin™ Nano Developer Kit</td>
+<td style="width: 25%;" rowspan="3"><a href="https://static6.arrow.com/aropdfconversion/c86fa1f5ba62313c39be3db382525230e675c8b/jetson-orin-datasheet-nano-developer-kit-2659382-r3.pdf">Download</a></td>
+</tr>
+<tr>
+<td style="width: 25%;"><a href="https://www.arrow.com/en/products/945-13766-0007-000/nvidia">945-13766-0000-000</a> - Kit for US, CA, CN, JP, PH Regions</td>
+</tr>
+<tr>
+<td style="width: 25%;"><a href="https://www.arrow.com/en/products/945-13766-0005-000/nvidia">945-13766-0005-000</a> -  Kit for EU, UK, RS, SG, VN, HK, KR, MY, IL</td>
+</tr>
+<tr>
+<td style="width: 25%;"><a href="https://www.arrow.com/en/products/rb5-vision-kit/thundercomm">RB5 VISION KIT</a></td>
+<td style="width: 50%;">Qualcomm® QRB5165 SoC for IoT</td>
+<td style="width: 25%;"><a href="https://static6.arrow.com/aropdfconversion/4b2282577da8a59a20445f163c5407f07d15694b/pgurl_8a3a6c19-9bf5-4dfa-b990-58dbdc943e8b.pdf">Download</a></td>
+</tr>
+<tr>
+<td style="width: 25%;"><a href="https://www.arrow.com/en/products/search?cat=&amp;q=MAX32650&amp;r=true">MAX32650</a></td>
+<td style="width: 50%;">Ultra-Low-Power Analog Devices Arm® Cortex®-M4 with FPU-Based MCU</td>
+<td style="width: 25%;"><a href="https://static6.arrow.com/aropdfconversion/68d19c60a77d9409a09665c9d3ecde47bf4c0fbb/max32650-max32652.pdf">Download</a></td>
+</tr>
+</tbody>
+</table>
 
-| Part Number             | Description                                          | Datasheet            |
-|-------------------------|------------------------------------------------------|----------------------|
-| [945-13766-0007-000](https://www.arrow.com/en/products/945-13766-0007-000/nvidia)  <br> [945-13766-0000-000](https://www.arrow.com/en/products/945-13766-0007-000/nvidia) <br> [945-13766-0005-000](https://www.arrow.com/en/products/945-13766-0005-000/nvidia) | NVIDIA® Jetson Orin™ Nano Developer Kit | [Download](https://static6.arrow.com/aropdfconversion/c86fa1f5ba62313c39be3db382525230e675c8b/jetson-orin-datasheet-nano-developer-kit-2659382-r3.pdf) |
-| [RB5 VISION KIT](https://www.arrow.com/en/products/rb5-vision-kit/thundercomm) | Qualcomm® QRB5165 SoC for IoT  | [Download](https://static6.arrow.com/aropdfconversion/4b2282577da8a59a20445f163c5407f07d15694b/pgurl_8a3a6c19-9bf5-4dfa-b990-58dbdc943e8b.pdf) |
-| [MAX32650](https://www.arrow.com/en/products/search?cat=&q=MAX32650&r=true) | Ultra-Low-Power Analog Devices Arm® Cortex®-M4 with FPU-Based MCU | [Download](https://static6.arrow.com/aropdfconversion/68d19c60a77d9409a09665c9d3ecde47bf4c0fbb/max32650-max32652.pdf) |
 
 
 ### Sensors
