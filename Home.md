@@ -4,7 +4,7 @@
 
 <br><br>
 
-![AMR_reference_design](https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/AMR_reference_design_1200x500-New.png)
+![AMR_reference_design](https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/AMR_reference_design_1200x500-New-2.png)
 
 <br><br>
 
@@ -22,7 +22,7 @@ The Arrow SmartRover AMR reference design simplifies the development of autonomo
 <img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/System%20Block%20Diagram.jpg" width="1000" alt-text="System Block Diagram">
 <br><br>
 
-
+### Processing
 
 <table style="width: 100%;">
 <thead>
