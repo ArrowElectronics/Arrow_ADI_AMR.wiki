@@ -34,16 +34,16 @@ The Arrow SmartRover AMR reference design simplifies the development of autonomo
 </thead>
 <tbody>
 <tr>
-<td style="width: 25%;"><a href="https://www.arrow.com/en/products/945-13766-0007-000/nvidia">945-13766-0007-000</a> - Kit for IN, TW Regions
+<td style="width: 25%;"><a href="https://www.arrow.com/en/products/945-13766-0007-000/nvidia">945-13766-0007-000</a><br><b>Kit for IN, TW Regions</b>
 </td>
 <td style="width: 50%;" rowspan="3">NVIDIA® Jetson Orin™ Nano Developer Kit</td>
 <td style="width: 25%;" rowspan="3"><a href="https://static6.arrow.com/aropdfconversion/c86fa1f5ba62313c39be3db382525230e675c8b/jetson-orin-datasheet-nano-developer-kit-2659382-r3.pdf">Download</a></td>
 </tr>
 <tr>
-<td style="width: 25%;"><a href="https://www.arrow.com/en/products/945-13766-0007-000/nvidia">945-13766-0000-000</a> - Kit for US, CA, CN, JP, PH Regions</td>
+<td style="width: 25%;"><a href="https://www.arrow.com/en/products/945-13766-0007-000/nvidia">945-13766-0000-000</a><br><b>Kit for US, CA, CN, JP, PH Regions</b></td>
 </tr>
 <tr>
-<td style="width: 25%;"><a href="https://www.arrow.com/en/products/945-13766-0005-000/nvidia">945-13766-0005-000</a> -  Kit for EU, UK, RS, SG, VN, HK, KR, MY, IL</td>
+<td style="width: 25%;"><a href="https://www.arrow.com/en/products/945-13766-0005-000/nvidia">945-13766-0005-000</a><br> <b>Kit for EU, UK, RS, SG, VN, HK, KR, MY, IL Regions</b></td>
 </tr>
 <tr>
 <td style="width: 25%;"><a href="https://www.arrow.com/en/products/rb5-vision-kit/thundercomm">RB5 VISION KIT</a></td>
