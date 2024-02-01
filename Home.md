@@ -73,8 +73,8 @@ The Arrow SmartRover AMR reference design simplifies the development of autonomo
 
 | Part Number             | Description                                          | Datasheet            |
 |-------------------------|------------------------------------------------------|----------------------|
-| [TMC5240](https://www.arrow.com/en/products/tmc5240atj/analog-devices) | Smart Integrated Stepper Driver and Controller &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | [Download](https://static6.arrow.com/aropdfconversion/aed28f90546521d5c7e088bff36cc2e9deeebc66/tmc5240_datasheet_rev_0.pdf) |
-| [QSH4218-51-10-049-10K](https://www.arrow.com/en/products/qsh4218-51-10-049-10k/analog-devices) | NEMA 17 stepper motor  | [Download](https://static6.arrow.com/aropdfconversion/f331a3609cbb2434bfd436d330d1add2aef5249d/qsh4218-x-10k_datasheet_rev1.40.pdf) |
+| [TMC5240](https://www.arrow.com/en/products/tmc5240atj/analog-devices) | Smart Integrated Stepper Driver and Controller &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | [Download](https://static6.arrow.com/aropdfconversion/aed28f90546521d5c7e088bff36cc2e9deeebc66/tmc5240_datasheet_rev_0.pdf)  |
+| [QSH4218-51-10-049-10K](https://www.arrow.com/en/products/qsh4218-51-10-049-10k/analog-devices) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | NEMA 17 stepper motor  | [Download](https://static6.arrow.com/aropdfconversion/f331a3609cbb2434bfd436d330d1add2aef5249d/qsh4218-x-10k_datasheet_rev1.40.pdf) |
 
 
 ### Power
