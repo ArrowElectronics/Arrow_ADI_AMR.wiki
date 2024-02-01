@@ -1,20 +1,15 @@
-<table style="width: 100%">
-  <tr>
-    <td><h2>How to Request the Arrow SmartRover AMR Reference Platform</h2></td>
-  </tr>
-  <tr>
-    <td>
-      <p>In your email, please include the following information:</p>
-      <ul>
-        <li>Your name and contact information</li>
-        <li>Your company name</li>
-        <li>A brief description of your project</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Arrow%20SmartRover%20AMR%20Logos_N.png" width="600">
-    </td>
-  </tr>
+<table style="width:100%">
+<tr>
+<td>
+<h2>How to Request the Arrow SmartRover AMR Reference Platform</h2>
+<p>To request the Arrow SmartRover AMR Reference Platform, please send an email to - <a href="mailto:gc.us.robotics.coe@arrow.com">GC.US.Robotics.COE@Arrow.com</p>.
+<ul>
+<li>Your name and contact information</li>
+<li>Your company name</li>
+<li>A brief description of your project</li>
+</ul>
+<div align="center">
+<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Arrow%20SmartRover%20AMR%20Logos_N.png" width="600">
+</div>
+</tr>
 </table>
