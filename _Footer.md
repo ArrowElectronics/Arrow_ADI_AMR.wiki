@@ -1,8 +1,8 @@
 <br>
 <div align="center" >
-<table style="width:100%;">
+<table>
 <tr>
-<td style="width:100%;">
+<td>
 <h2>How to Request the Arrow SmartRover AMR Reference Platform</h2>
 <p>To request the Arrow SmartRover AMR Reference Platform, please send an email to - <a href="mailto:gc.us.robotics.coe@arrow.com">GC.US.Robotics.COE@Arrow.com</p>
 <ul>
