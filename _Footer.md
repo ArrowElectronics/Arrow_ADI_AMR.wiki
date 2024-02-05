@@ -7,7 +7,7 @@
 <li>A brief description of your project</li>
 </ul>
 <div align="center">
-<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Arrow%20SmartRover%20AMR%20Logos.jpg" width="500">
+<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Arrow%20SmartRover%20AMR%20Logos_1blue.jpg" width="500">
 </div>
 </div>
 <br>
