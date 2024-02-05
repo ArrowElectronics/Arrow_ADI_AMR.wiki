@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/117731413/229471702-bd93e93f-7281-43e7-8b9b-12b34860f8bf.png" width="270">
+<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/einfochips%20Logo.jpg" width="270">
 <br><br>
 
 * ### [AMR Introduction and Overview](#)
