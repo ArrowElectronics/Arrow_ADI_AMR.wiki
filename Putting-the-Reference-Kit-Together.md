@@ -64,7 +64,7 @@ Connect both wi-fi antenna back side of AMR.
 
 <div align="center">
 <br>
-<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Antenna%20mount.png" width="280">
+<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Antenna%20mount.png" width="450">
 <br>
 </div><br>
 
