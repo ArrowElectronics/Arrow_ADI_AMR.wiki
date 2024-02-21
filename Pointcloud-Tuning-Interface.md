@@ -12,3 +12,11 @@ Add Publish panel and configure Topic name 'ptcloudcommand' , Message Schema nam
 
 <br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Pointcloud-2.png" width="600"></div><br>
 
+Next step is We need to configure default values of  Pointcloud range.
+
+Default Point cloud Range Values- 
+
+x_min=-1.0, x_max=1.0 ,
+
+
+<br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Pointcloud-2.png" width="600"></div><br>
