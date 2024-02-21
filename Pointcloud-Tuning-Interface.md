@@ -12,11 +12,22 @@ Add Publish panel and configure Topic name 'ptcloudcommand' , Message Schema nam
 
 <br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Pointcloud-2.png" width="600"></div><br>
 
-Next step is We need to configure default values of  Pointcloud range.
+Next step is we need to configure default values of  Pointcloud range.
 
-Default Point cloud Range Values- 
-
+Default Pointcloud Range Values- 
+```
 x_min=-1.0, x_max=1.0 ,
 
+y_min=-2.0, y_max=0.35
 
-<br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Pointcloud-2.png" width="600"></div><br>
+z_min=0.69, z_max=2.0
+```
+
+<br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Pointcloud-3.png" width="600"></div><br>
+
+If you need to tune as ground noise, then set y_max value
+
+If you need to tune as per specific Object's size i.e. Golf ball , then set z_min value 
+
+After set value and Publish command. Its will affect Value in 5-8 seconds.
+
