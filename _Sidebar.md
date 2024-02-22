@@ -3,17 +3,25 @@
 
 * ### [AMR Introduction and Overview](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/AMR-Introduction-and-Overview)
 * ### [Kit Contents and Packaging List](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Kit-contents-and-Packaging-list)
-* ### [Getting Started with the Demo](#)
-  * **[Putting the Reference Kit Together](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Putting-the-Reference-Kit-Together)** 
-  * **[List of Demos Available](#)**
+* ### [Putting the Reference Kit Together](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Putting-the-Reference-Kit-Together)
+* ### [Getting Started with Robot](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Getting-Started-with-Robot)
 
-    * [Teleoperation](#)
-    * [Simultaneous Localization and Mapping (SLAM)](#)
-    * [Autonomous Navigation](#)
-    * [Obstacle Detection and Avoidance](#)
+  * [Power on](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Getting-Started-with-Robot#1-power-on)
+  * [Connecting to Robot Over Hotspot](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Getting-Started-with-Robot#2-connecting-to-robot-over-hotspot)
+  * [Connecting to Foxglove](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Getting-Started-with-Robot#3-connecting-to-foxglove)
+  * [List of Demos](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Teleoperation-Demo)
+
+    * [Teleoperation](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Teleoperation-Demo)
+    * [Simultaneous Localization and Mapping (SLAM)](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Simultaneous-Localization-and-Mapping-(SLAM))
+    * [Autonomous Navigation](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Autonomous-Navigation)
+    * [Obstacle Detection and Avoidance](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Obstacle-Detection-and-Avoidance)
     * [Sensor Fusion](#)
 
 * ### [How to Charge the Robot](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/How-to-charge-the-Robot)
+
+* ### [Pointcloud Tuning Interface](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Pointcloud-Tuning-Interface)
+
+* ### [Troubleshooting](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Troubleshooting)
 
 * ### [Software for Developers](#)
 
