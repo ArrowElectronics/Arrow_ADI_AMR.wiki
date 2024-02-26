@@ -1,6 +1,6 @@
 # How to Charge the Robot
 
-For charging AMR battery, there is an ISDT Q6 dc to dc charger available in the case.
+For charging the AMR battery, there is an ISDT Q6 Dc to Dc charger available in the case.
 
 <div align="center">
 <br>
@@ -8,7 +8,7 @@ For charging AMR battery, there is an ISDT Q6 dc to dc charger available in the 
 <br>
 </div><br>
 
-Step 1: Turn off the robot and then insert the XT60 female connector of charger to the XT60 male connector of the AMR. 
+**Step 1:** Turn off the robot and then insert the XT60 female connector of charger to the XT60 male connector of the AMR. 
 
 <div align="center">
 <br>
@@ -16,15 +16,15 @@ Step 1: Turn off the robot and then insert the XT60 female connector of charger 
 <br>
 </div><br>
 
-Step 2: Plug the battery charger input adaptor into the AC source wall socket. The AC input range is 100-240VAC at 50-60Hz.
+**Step 2:** Plug the battery charger input adaptor into the AC source wall socket. The AC input range is 100-240 VAC at 50-60 Hz.
 
 <div align="center">
 <br>
-<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/How%20to%20charge%20the%20Robot_step1-2.jpg" width="500">
+<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/How%20to%20charge%20the%20Robot_step-2.jpg" width="350">
 <br>
 </div><br>
 
-Step 3: Configure the settings of the Q6 Nano SMART charger as shown in the table below.
+**Step 3:** Configure the settings of the Q6 Nano SMART charger as shown in the table below.
 <br><br>
 <div align="center">
 <table border="1">
@@ -41,7 +41,7 @@ Step 3: Configure the settings of the Q6 Nano SMART charger as shown in the tabl
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Condition&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.20V&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.20 V&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cells&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -49,14 +49,14 @@ Step 3: Configure the settings of the Q6 Nano SMART charger as shown in the tabl
   </tr>
   <tr>
     <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Current&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.5A&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.5 A&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
   </tr>
 </table>
 </div>
 
-> ### Warning: Do not increase the current beyond 1.5Amps
+> ### Warning: Do not increase the current beyond 1.5 Amps
 
-Step 4: Select the “Start” on the screen to save the configuration and start charging the battery.
+**Step 4:** Select the “Start” on the screen to save the configuration and start charging the battery.
 
 <div align="center">
 <br>
@@ -64,7 +64,7 @@ Step 4: Select the “Start” on the screen to save the configuration and start
 <br>
 </div><br>
 
-Step 5: Select (✓) & press the button on the charger to allow unbalance charging.
+**Step 5:** Select (✓) & press the button on the charger to allow unbalance charging.
 
 <div align="center">
 <br>
@@ -72,7 +72,15 @@ Step 5: Select (✓) & press the button on the charger to allow unbalance chargi
 <br>
 </div><br>
 
-Step 5: Charger will indicate by beep sound if the battery gets fully charged and screen will show message as shown in figure.
+**Step 6:** You can check battery SOC by the bar present on the top of the screen as shown in figure.
+
+<div align="center">
+<br>
+<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/How%20to%20charge%20the%20Robot_step-6.jpg.png" width="450">
+<br>
+</div><br>
+
+**Step 7:** Charger will indicate by beep sound if the battery gets fully charged and screen will show message as shown in figure.
 
 <div align="center">
 <br>
@@ -80,4 +88,4 @@ Step 5: Charger will indicate by beep sound if the battery gets fully charged an
 <br>
 </div><br>
 
-Step 8: First switch off the AC power and unplug it from the wall socket, then unplug the XT60 connector from AMR.
+**Step 8:** First switch off the AC power and unplug it from the wall socket, then unplug the XT60 connector from AMR.
