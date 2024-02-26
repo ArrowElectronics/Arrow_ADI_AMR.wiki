@@ -9,7 +9,7 @@ Take out the AMR from case.
 
 ## 3. Battery Installation Steps
 
-1. Open the battery compartment, which is at the bottom of the AMR, using screwdriver. There are 4 Screws which needed to open to access battery compartment.
+1. Open the battery compartment, located at the bottom of the AMR, using a screwdriver. There are 4 screws that need to be removed to access the battery compartment
 
 <div align="center">
 <br>
@@ -17,7 +17,7 @@ Take out the AMR from case.
 <br>
 </div><br>
 
-2. Open the battery compartment, which is at the bottom of the AMR, using screwdriver. There are 4 Screws which needed to open to access battery compartment.
+2. Connect the battery’s XT90 female connector to the XT90 male connector present in the AMR battery compartment
 
 <div align="center">
 <br>
@@ -25,7 +25,7 @@ Take out the AMR from case.
 <br>
 </div><br>
 
-3. Tilt and insert the battery in straps and tighten the battery straps.
+3. Tilt and insert the battery in straps and tighten the battery straps
 
 <div align="center">
 <br>
@@ -33,7 +33,7 @@ Take out the AMR from case.
 <br>
 </div><br>
 
-4. Close the battery compartment. And tighten all four screws.
+4. Close the battery compartment and tighten all four screws
 
    **Recommended Battery:** 
 
@@ -42,7 +42,7 @@ Take out the AMR from case.
 
 ## 4. ToF Installation
 
-1. Take out ToF from the bottom compartment of the Case and press it downward after keeping it on the top of the mounting, as shown in below image. 
+1. Take out ToF from the bottom compartment of the case and press it downward after keeping it on the top of the mounting, as shown in the below image
 
 <div align="center">
 <br>
@@ -50,7 +50,7 @@ Take out the AMR from case.
 <br>
 </div><br>
 
-2. Connect Type C cable (which is present just above of the AMR) in type c port of ToF 
+2. Connect the Type C cable, located just above the AMR, to the Type C port of the ToF. 
 
 <div align="center">
 <br>
