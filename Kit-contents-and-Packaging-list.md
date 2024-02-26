@@ -44,7 +44,7 @@
 1. There is a Type C connector at the backside of AMR to directly access Type C port of the NVIDIA Orin
 1. The Estop switch is used in any emergency conditions where a user wants to stop the AMR
 1. There is a 24 V DC input connector to power the AMR directly from a 24 V DC adaptor. Whenever a DC adaptor is inserted, battery supply will automatically get disconnected and the AMR will be powered up by DC supply
-   * Recommended 24 V adaptor: https://www.phihong  .com/products/adapters/ppl300u-240/
+   * Recommended 24 V adaptor: https://www.phihong.com/products/adapters/ppl300u-240/
 1. There is one panel mount XT60 male connector, which is used for charging the robot battery. Please refer to battery charging instructions to charge the battery
 
 
