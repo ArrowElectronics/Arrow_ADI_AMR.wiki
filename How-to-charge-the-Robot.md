@@ -88,4 +88,4 @@ For charging the AMR battery, there is an ISDT Q6 Dc to Dc charger available in 
 <br>
 </div><br>
 
-**Step 8:** First switch off the AC power and unplug it from the wall socket, then unplug the XT60 connector from AMR.
+**Step 8:** First switch off the AC power and unplug it from the wall socket, then unplug the XT60 connector from the AMR.
