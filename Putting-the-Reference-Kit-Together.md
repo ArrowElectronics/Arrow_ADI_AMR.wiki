@@ -4,10 +4,10 @@
 Take out the AMR from case. 
 1. Open the case and take out the robot from the box.
    1. Insert Image
-1. Take out ToF from the bottom compartment of the Case.
+1. Take out ToF from the bottom compartment of the case.
    1. Insert Image
 
-## 3. Battery Installation Steps
+## Battery Installation Steps
 
 1. Open the battery compartment, located at the bottom of the AMR, using a screwdriver. There are 4 screws that need to be removed to access the battery compartment
 
@@ -40,9 +40,9 @@ Take out the AMR from case.
    * https://hobbyking.com/en_us/turnigy-high-capacity-10000mah-6s-12c-multi-rotor-lipo-pack-w-xt90.html
    * https://hobbyking.com/en_us/turnigy-high-capacity-battery-8000mah-6s-12c-drone-lipo-pack-xt90.html
 
-## 4. ToF Installation
+## ToF Installation
 
-1. Take out ToF from the bottom compartment of the case and press it downward after keeping it on the top of the mounting, as shown in the below image
+1. Take out ToF from the bottom compartment of the case and press it downward after keeping it on the top of the mounting, as shown in the below image.
 
 <div align="center">
 <br>
@@ -58,9 +58,9 @@ Take out the AMR from case.
 <br>
 </div><br>
 
-## 5. Antenna mount 
+## Antenna Mount 
 
-Connect both wi-fi antenna back side of AMR. 
+Connect both Wi-Fi antennas back side of AMR. 
 
 <div align="center">
 <br>
@@ -68,5 +68,5 @@ Connect both wi-fi antenna back side of AMR.
 <br>
 </div><br>
 
-## 6. Turn on the AMR by pressing ON/OFF switch
+## Turn on the AMR by pressing ON/OFF switch
 
