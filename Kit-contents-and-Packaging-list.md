@@ -22,10 +22,10 @@
 
 **As shown in the above image:**
 
-1. The YDLIDAR X2 is mounted on the front side of AMR and is directly connected to the Orine Nano
+1. The YDLIDAR X2 is mounted on the front side of the AMR and is directly connected to the Orine Nano
 1. The ADI ToF is mounted on top of the AMR
 1. The FAE kit controller board contains all motor drivers, power supply unit, and control unit
-1. The 100mm Aluminum Mecanum wheels (4a, 4b, 4c & 4d) are used, allowing the AMR to achieve omnidirectional movement
+1. The 100 mm Aluminum Mecanum wheels (4a, 4b, 4c, and 4d) are used, allowing the AMR to achieve omnidirectional movement
 
 ### The Back Side of FAE Kit Robot:
 
