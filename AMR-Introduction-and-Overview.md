@@ -23,7 +23,7 @@ The AMR generates vast quantities of data from their sensors and interactions, n
 | Weight                     | 13 Kg                                     |
 | SBC (Single Board Computers)| NVIDIA® Jetson Orin™                    |
 | MCU                         | MAX32650 (ultra-low power Arm® Cortex® M4 with FPU based MCU)|
-| Remote Controller           | Redgear Wireless gamepad                   |
+| Remote Controller           | Redgear wireless gamepad                   |
 | IMU                         | ADLS16470                                 |
 | ToF                         | EVAL-ADTF31750D-NXZ                        |
 | Lidar Sensor                | YDLIDAR X2L                               |
