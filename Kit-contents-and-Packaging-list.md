@@ -4,13 +4,13 @@
 
 * AMR
 * ADI - ToF (EVAL-ADTF3175D-NXZ)
-* Wi-fi antennas (two)
-* Battery charger with XT60 female to female cable & 19V adaptor
+* Wi-Fi antennas (two)
+* Battery charger with XT60 female to female cable & 19 V adaptor
 * Wireless gamepad (Joystick) with micro-USB cable
 * Screwdriver set
 
 
-## 2. Labelling AMR
+## Labelling AMR
 
 ### The Top Side of FAE Kit Robot:
 
