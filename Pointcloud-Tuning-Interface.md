@@ -8,11 +8,11 @@ To start the pointcloud tuning we have to enable the TOF data and URDF data as t
 
 <br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Pointcloud-1.png" width="600"></div><br>
 
-Add publish panel and configure topic name `ptcloudcommand` , Message Schema name `ark_msg/msg/PTCLOUDFILTER` 
+Add publish panel and configure topic name `ptcloudcommand`, Message Schema name `ark_msg/msg/PTCLOUDFILTER` 
 
 <br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Pointcloud-2.png" width="600"></div><br>
 
-Next step is we need to configure default values of  Pointcloud range.
+Next step is we need to configure default values of pointcloud range.
 
 Default Pointcloud Range Values- 
 ```
