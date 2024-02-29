@@ -1,4 +1,4 @@
-# How to Charge the Robot
+
 
 For charging the AMR battery, there is an ISDT Q6 DC to DC charger available in the case.
 
