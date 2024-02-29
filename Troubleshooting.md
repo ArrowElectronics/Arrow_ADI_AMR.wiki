@@ -1,4 +1,4 @@
-# Troubleshooting
+
 
 ### OLED is Showing Master Down
 
