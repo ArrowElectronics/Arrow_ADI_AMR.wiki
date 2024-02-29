@@ -1,7 +1,7 @@
-# Putting the Reference Kit Together
 
 
-Take out the AMR from case. 
+### Take out the AMR from the case
+
 1. Open the case and take out the robot from the box.
    1. Insert Image
 1. Take out ToF from the bottom compartment of the case.
