@@ -1,4 +1,5 @@
-# Getting Started with Robot
+
+
 ## 1. Power ON
 
 Power on the robot by pressing the switch with a power symbol on the backside of the robot. This will start the robot and initialize all the necessary hardware and software packages.
