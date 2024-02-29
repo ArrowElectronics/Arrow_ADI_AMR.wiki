@@ -1,5 +1,3 @@
-# Kit Contents and Packaging List
-
 ### Case contents 
 
 * AMR
