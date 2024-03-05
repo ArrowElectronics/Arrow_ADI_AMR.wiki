@@ -24,6 +24,8 @@
 
 * ### [Troubleshooting](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Troubleshooting)
 
+* ### [How to Repack the AMR for Shipment](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/How-to-Repack-the-AMR-for-Shipment)
+
 * ### [Software for Developers](#)
 
   * **[Sensors](#)** 
