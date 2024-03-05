@@ -3,9 +3,19 @@
 ### Take out the AMR from the case
 
 1. Open the case and take out the robot from the box.
-   1. Insert Image
+<div align="center">
+<br>
+<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Inside%20bag%20pic.jpeg" width="450">
+<br>
+</div><br>
+
 1. Take out ToF from the bottom compartment of the case.
-   1. Insert Image
+<div align="center">
+<br>
+<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/ToF%20inside%20SmartRover.png" width="450">
+<br>
+</div><br>
+
 
 ## Battery Installation Steps
 
