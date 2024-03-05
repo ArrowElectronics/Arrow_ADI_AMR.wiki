@@ -18,4 +18,4 @@ The left thumb joystick is used to move robots in x, y direction i.e. forward, b
 
 To make robot turn or do in-place rotation, the right thumb joystick should be used.
 
-<br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/teleoperation-demo-3.png" width="600"></div><br>
+<br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Inplace%20rotation1.png.jpg" width="600"></div><br>
