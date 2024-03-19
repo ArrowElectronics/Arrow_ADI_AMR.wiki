@@ -18,9 +18,9 @@ Default Pointcloud Range Values-
 ```
 x_min=-1.0, x_max=1.0
 
-y_min=-2.0, y_max=0.35
+y_min=-0.2, y_max=0.19
 
-z_min=0.69, z_max=2.0
+z_min=0.40, z_max=2.0
 ```
 
 <br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Pointcloud-3.png" width="600"></div><br>
