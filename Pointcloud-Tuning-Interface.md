@@ -25,9 +25,7 @@ z_min=0.40, z_max=2.0
 
 <br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Pointcloud-3.png" width="600"></div><br>
 
-If you need to tune as ground noise, then set "y_max" value
-
-If you need to tune as per specific object's size i.e. Golf ball, then set "z_min" value 
+If you are seeing ground noise in map, then decrease "y_max" value by 0.01
 
 After setting value and publishing command. It will affect value in 5-8 seconds.
 
