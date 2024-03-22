@@ -16,6 +16,7 @@
     * [Simultaneous Localization and Mapping (SLAM)](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Simultaneous-Localization-and-Mapping-(SLAM))
     * [Autonomous Navigation](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Autonomous-Navigation)
     * [Obstacle Detection and Avoidance](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Obstacle-Detection-and-Avoidance)
+    * [Loop Demo](#)
     * [Sensor Fusion](#)
 
 * ### [How to Charge the Robot](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/How-to-charge-the-Robot)
