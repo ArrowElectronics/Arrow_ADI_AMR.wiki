@@ -16,6 +16,13 @@ The Arrow SmartRover AMR reference design simplifies the development of autonomo
 * **Reduced costs:** Offers a cost-effective solution, providing all essential hardware and software components for AMR development.
 * **Easy integration:** Based on open-source standards, streamlining integration into existing robotics systems.
 
+<br><br>
+<div align="center">
+<a href="#"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/AMR%20Smartrover%20Thumbnail.jpg" width="700" alt-text="AMR SmartRover"></a>
+</div>
+<br><br>
+
+
 
 ## System Block Diagram
 <br><br>
