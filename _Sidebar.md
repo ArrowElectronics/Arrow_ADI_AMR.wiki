@@ -26,26 +26,3 @@
 * ### [Troubleshooting](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/Troubleshooting)
 
 * ### [How to Repack the AMR for Shipment](https://github.com/ArrowElectronics/Arrow_ADI_AMR/wiki/How-to-Repack-the-AMR-for-Shipment)
-
-* ### [Software for Developers](#)
-
-  * **[Sensors](#)** 
-
-    * [ToF](#)
-    * [IMU](#)
-
-  * **[Processing](#)** 
-
-    * [MAX32650](#)
-    * [NVIDIA Orin](#)
-
-      * [Jetpack v5.1.2 on Orin Nano](#)
-      * [ROS2 Galactic](#)
-      * [Nav2 Galactic](#)
-      * [Cartographer Galactic](#)
-      * [Object Detection](#)
-      * [RTABMap Galactic](#)
-      * [RTABMap ROS Galactic](#)
-      * [Robot_localization Galactic](#)
-
-<br><br>
