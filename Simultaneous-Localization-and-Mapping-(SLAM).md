@@ -19,3 +19,13 @@ To visualize the map and robot you must add the 3D panel for the same, this can 
 Scroll down in the panel section of 3D, select the topic with the eye button on the right of topics available in the Topics section. This will enable the topics to appear on 3D panel. Select 'robot description' and 'map' to visualize the robot on the map, as shown below.
 
 <br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/SLAM-3.png" width="600"></div><br>
+
+<div align="center">
+<br>
+
+<p><b>Watch this video for more information</p>
+
+<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/FAE+Kit+Demos/%5B0003%5D+slam+and+navigation+using+foxglove+GUI.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/SLAM-tn.png" width="600"></a>
+<br>
+
+</div><br>
