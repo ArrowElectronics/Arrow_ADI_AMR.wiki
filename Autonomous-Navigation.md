@@ -1,5 +1,3 @@
-# Autonomous Navigation
-
 For autonomous navigation, we have started all necessary commands, we can only add few more topics to visualize the navigation. The topics to be added are local_costmap and global_costmap. That can be done by same by clicking on eye like icon. 
 
 To initialize the robot on loaded map, scroll on 3D panel settings inside "Publish" select Type as "Pose estimate". Enter the topic as "/initialpose".
