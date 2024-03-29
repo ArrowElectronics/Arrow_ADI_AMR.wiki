@@ -1,5 +1,3 @@
-# Teleoperation Demo
-
 After connecting to Foxglove and adding the publish panel with “`ark_command`” topic we are ready to go with our teleoperation demo. This teleoperation demo will allow joystick and robot to communicate, and we can operate the robot with the joystick.
 
 In teleop data, true the data and click on the "Publish" button at the lower right corner as shown.
