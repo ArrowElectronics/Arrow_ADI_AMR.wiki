@@ -74,8 +74,18 @@ Connect both Wi-Fi antennas back side of AMR.
 
 <div align="center">
 <br>
-<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Antenna%20mount.png" width="450">
+<img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Antenna-mount.png" width="450">
 <br>
+</div><br>
+
+
+<div align="center">
+<br>
+
+
+<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/Antenna+Mounting.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Antenna%20mount-tn.png" width="450"></a>
+<br>
+
 </div><br>
 
 ## Turn on the AMR by pressing ON/OFF switch
