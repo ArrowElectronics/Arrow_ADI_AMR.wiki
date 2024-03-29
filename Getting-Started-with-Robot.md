@@ -99,3 +99,13 @@ Now select the topic name **"/arkcommand"** which will show application name on 
 <br>
 
 There are five operations given (teleop, lidar, slam_navigation, tof, and urdf). Enter **“true”** to start the desired operation, and **“false”** to stop the desired operation in publish panel.
+
+<div align="center">
+<br>
+
+<p><b>Watch this video for more information</p>
+
+<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/FAE+Kit+Demos/%5B0001%5D+Getting+started+-+connecting+with+Foxglove+GUI.mp4 "><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Connecting_with_foxglove-tn.png" width="500"></a>
+<br>
+
+</div><br>
