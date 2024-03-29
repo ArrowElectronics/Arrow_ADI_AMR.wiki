@@ -1,5 +1,3 @@
-# Simultaneous Localization and Mapping (SLAM)
-
 Simultaneous localization and mapping attempts to make a robot or other autonomous vehicle map an unfamiliar area while, at the same time, determining where within that area the robot itself is located.
 
 To run SLAM, we first need to start its dependencies, i.e. LIDAR and URDF. LIDAR is used to create the environment map, while URDF shows the robot model on the map.
