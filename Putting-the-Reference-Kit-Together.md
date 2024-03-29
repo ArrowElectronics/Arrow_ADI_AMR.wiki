@@ -50,6 +50,17 @@
    * https://hobbyking.com/en_us/turnigy-high-capacity-10000mah-6s-12c-multi-rotor-lipo-pack-w-xt90.html
    * https://hobbyking.com/en_us/turnigy-high-capacity-battery-8000mah-6s-12c-drone-lipo-pack-xt90.html
 
+<div align="center">
+<br>
+
+<p><b>Watch this video for more information</p>
+
+<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/Installing+Battery.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Battery-tn.png" width="500"></a>
+<br>
+
+</div><br>
+
+
 ## ToF Installation
 
 1. Take out ToF from the bottom compartment of the case and press it downward after keeping it on the top of the mounting, as shown in the below image.
@@ -68,6 +79,17 @@
 <br>
 </div><br>
 
+<div align="center">
+<br>
+
+<p><b>Watch this video for more information</p>
+
+<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/Mounting+TOF.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/ToF-tn.png" width="500"></a>
+<br>
+
+</div><br>
+
+
 ## Antenna Mount 
 
 Connect both Wi-Fi antennas back side of AMR. 
@@ -76,14 +98,15 @@ Connect both Wi-Fi antennas back side of AMR.
 <br>
 <img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Antenna-mount.png" width="450">
 <br>
-</div><br>
+</div><br><br>
 
 
 <div align="center">
 <br>
 
+<p><b>Watch this video for more information</p>
 
-<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/Antenna+Mounting.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Antenna%20mount-tn.png" width="450"></a>
+<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/Antenna+Mounting.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Antenna%20mount-tn.png" width="500"></a>
 <br>
 
 </div><br>
