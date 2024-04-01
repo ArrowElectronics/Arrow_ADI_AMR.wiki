@@ -18,7 +18,7 @@ The Arrow SmartRover AMR reference design simplifies the development of autonomo
 
 <br><br>
 <div align="center">
-<a href="#"><img src="hhttps://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/AMR%20Smartrover%20Thumbnail_New.jpg" width="700" alt-text="AMR SmartRover"></a>
+<a href="#"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/AMR%20Smartrover%20Thumbnail_New.jpg" width="700" alt-text="AMR SmartRover"></a>
 </div>
 <br><br>
 
