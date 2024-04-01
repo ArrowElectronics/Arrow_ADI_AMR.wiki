@@ -34,7 +34,7 @@ After setting value and publishing command. It will affect value in 5-8 seconds.
 
 <p><b>Watch this video for more information</p>
 
-<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/FAE+Kit+Demos/%5B0005%5D+Pointcloud+tuning+demo.mp4 "><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Pointcloud%20tuning%20interface-tn.png" width="600"></a>
+<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/FAE+Kit+Demos/%5B0005%5D+Pointcloud+tuning+demo.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Pointcloud%20tuning%20interface-tn.png" width="600"></a>
 <br>
 
 </div><br>
