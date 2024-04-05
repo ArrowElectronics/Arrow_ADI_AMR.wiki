@@ -19,6 +19,6 @@ Once you restart verify if it is working or not by seeing the status or by log
 “sudo systemctl status multinode.service”
 “sudo systemctl status foxglovewebsocket.service”
 OR
-“sudo journalctl -fu multimode” 
+“sudo journalctl -fu multinode” 
 “sudo journalctl -fu foxglovewebsocket”
 ```
