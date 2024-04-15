@@ -113,7 +113,7 @@ The Arrow SmartRover AMR reference design simplifies the development of autonomo
 <td><a href="https://static6.arrow.com/aropdfconversion/3b7d5c76be95e1b23d3bdfb1a92781b741065dcb/ltc7805.pdf">Download</a></td>
 </tr>
 <tr>
-<td><a href="https://www.arrow.com/en/products/search?cat=&q=ADT7301&r=true">ADT7301</a></td>
+<td><a href="https://www.arrow.com/en/products/ltc4359hdcbtrmpbf/analog-devices?region=europe&utm_source=FindChips&utm_medium=Aggregator&utm_term=InvListing-Product&utm_content=Arrow-Region&utm_campaign=FindChips-2023">LTC4359</a></td>
 <td>Ideal Diode Controller</td>
 <td><a href="https://static6.arrow.com/aropdfconversion/4532bf12831d4d30cab4098e3675556555711fa7/ltc4359.pdf">Download</a></td>
 </tr>
