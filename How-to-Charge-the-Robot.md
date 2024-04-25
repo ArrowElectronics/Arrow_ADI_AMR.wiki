@@ -95,7 +95,7 @@ For charging the AMR battery, there is an ISDT Q6 DC to DC charger available in 
 
 <p><b>Watch this video for more information</p>
 
-<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/Charging+Battery.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/charge%20the%20battery-tn.png" width="500"></a>
+<a href="https://youtu.be/BNV2lQZpnag?si=MVhcqICfU6Pz3Cx6"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/charge%20the%20battery-tn.png" width="500"></a>
 <br>
 
 </div><br>
