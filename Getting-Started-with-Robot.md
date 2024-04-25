@@ -7,11 +7,11 @@ Power on the robot by pressing the switch with a power symbol on the backside of
 After the robot is initialized, you may see robot in **ESTOP** pressed condition which can be verified by seeing the **OLED** placed at back of robot on left side or by seeing the LEDs on controller board.
 
 
-### Both LEDs are Showing Red Indicating that the Robot's E-stop is Pressed
+### If E-Stop is pressed, AMR will not move and both LEDs will be showing Red
 
 <br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Power%20ON%20-Red.jpg" width="400"></div><br>
 
-### Both LEDs are Showing Blue, Indicating that the Robot's Motor is Engaged and Ready to Move
+### To unpressed E-stop, rotate E-stop red button to clockwise. Here, both LEDs will be showing blue, indicating that the Robot's Motor is Engaged and Ready to Move
 
 <br><div align="center"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Power%20ON%20-blue.jpg" width="400"></div><br>
 
