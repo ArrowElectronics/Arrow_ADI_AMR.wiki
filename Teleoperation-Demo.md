@@ -27,7 +27,7 @@ To make robot turn or do in-place rotation, the right thumb joystick should be u
 
 <p><b>For teleoperation using joystick watch this video</p>
 
-<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/FAE+Kit+Demos/%5B0002-1%5D+teleoperation+using+joystick.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Connecting_with_joystick-tn.jpg" width="600"></a>
+<a href="https://youtu.be/Lo0Z-QY2IbY?si=gnC65mro7fqcjYgs"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Connecting_with_joystick-tn.jpg" width="600"></a>
 <br>
 
 </div><br>
@@ -37,7 +37,7 @@ To make robot turn or do in-place rotation, the right thumb joystick should be u
 
 <p><b>For teleoperation using keypad watch this video</p>
 
-<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/FAE+Kit+Demos/%5B0002-2%5D+-+robot+teleoperation+using+teleop+twist+keyboard.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Connecting_with_keypad-tn.png" width="600"></a>
+<a href="https://youtu.be/nfh0iNgxYcA?si=h6EzXzYe1m7oM3hY"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Connecting_with_keypad-tn.png" width="600"></a>
 <br>
 
 </div><br>
