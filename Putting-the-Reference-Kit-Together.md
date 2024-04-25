@@ -79,15 +79,6 @@
 <br>
 </div><br>
 
-<div align="center">
-<br>
-
-<p><b>Watch this video for more information</p>
-
-<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/Mounting+TOF.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/ToF-tn.png" width="500"></a>
-<br>
-
-</div><br>
 
 
 ## Antenna Mount 
