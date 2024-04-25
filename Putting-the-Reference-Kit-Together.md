@@ -55,7 +55,7 @@
 
 <p><b>Watch this video for more information</p>
 
-<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/Installing+Battery.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Battery-tn.png" width="500"></a>
+<a href="https://www.youtube.com/watch?v=GGT4i92XHXg"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Battery-tn.png" width="500"></a>
 <br>
 
 </div><br>
@@ -106,7 +106,7 @@ Connect both Wi-Fi antennas back side of AMR.
 
 <p><b>Watch this video for more information</p>
 
-<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/Antenna+Mounting.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Antenna%20mount-tn.png" width="500"></a>
+<a href="https://youtu.be/s-7K_VZxsZI?si=mqD6uul4RHpUj8EZ"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Antenna%20mount-tn.png" width="500"></a>
 <br>
 
 </div><br>
