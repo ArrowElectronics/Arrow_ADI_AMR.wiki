@@ -23,7 +23,7 @@ Scroll down in the panel section of 3D, select the topic with the eye button on 
 
 <p><b>Watch this video for more information</p>
 
-<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/FAE+Kit+Demos/%5B0003%5D+slam+and+navigation+using+foxglove+GUI.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/SLAM-tn.png" width="600"></a>
+<a href="https://youtu.be/78ObdQL9vxA?si=YQwNnQhlmPrRKs3v"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/SLAM-tn.png" width="600"></a>
 <br>
 
 </div><br>
