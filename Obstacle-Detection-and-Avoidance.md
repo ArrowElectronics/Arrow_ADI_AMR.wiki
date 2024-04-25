@@ -27,7 +27,7 @@ If the color of the obstacle and object in the map is not the same as shown abov
 
 <p><b>Watch this video for more information</p>
 
-<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/FAE+Kit+Demos/%5B0004%5D+Obstacle+detection+and+avoidance.mp4"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/obstacle_detection_avoidance-tn.png" width="600"></a>
+<a href="https://youtu.be/PcxUB4Lxz0c?si=HCZEeeRbyOFp7QTP"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/obstacle_detection_avoidance-tn.png" width="600"></a>
 <br>
 
 </div><br>
