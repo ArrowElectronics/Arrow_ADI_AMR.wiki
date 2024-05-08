@@ -24,6 +24,6 @@ Sensor fusion odometry: **/odometry/filtered**
 <div align="center">
 <p><b>To perform sensor fusion and check its impact, watch this video</p>
 
-<a href="https://eic-adi.s3.us-east-2.amazonaws.com/EIC-ADI/Demo+videos/FAE/FAE+Kit+Demos/%5B0007%5D+SensorfuseOdometryComparision.mp4" target="_blank"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Sensor-Fusion.png" width="700" alt-text="AMR SmartRover"></a>
+<a href="https://youtu.be/EUGo1FDC1vM?si=dlC4LxBRYD8lXKe2" target="_blank"><img src="https://github.com/ArrowElectronics/Arrow_ADI_AMR/blob/lalitha-oruganti-patch-1/Git%20Images/Sensor-Fusion.png" width="700" alt-text="AMR SmartRover"></a>
 </div>
 <br><br>
