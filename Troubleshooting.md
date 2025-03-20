@@ -4,7 +4,7 @@
 
 SSH into the robot after connecting to hotspot, and then execute the following command in the command prompt 
 
-“ssh [adi-robotics-kit@192.168.125.1](mailto:adi-robotics-kit@192.168.125.1)“
+“ssh [smartrover@192.168.125.1](mailto:adi-robotics-kit@192.168.125.1)“
 
 And enter password “einfochips”. Once you SSH into the system enter the below command to restart the services.
 
